@@ -1,5 +1,5 @@
 # 💫 About Me:
-💡 Passionate about Python Development, AI Tools, and Open Source Develop<br>🌱 Currently learning Python & Java & Machine Learning<br>⚡ Fun fact: I debug faster with coffee ☕ + music 🎶<br>🎯 Goal: Build projects that make Tech Fun Again 🚀
+💡 Passionate about Python Development, AI Tools, and Open Source Development<br>🌱 Currently learning Python & Java & Machine Learning<br>⚡ Fun fact: I debug faster with coffee ☕ + music 🎶<br>🎯 Goal: Build projects that make Tech Fun Again 🚀
 
 
 ## 🌐 Socials:
